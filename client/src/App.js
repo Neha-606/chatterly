@@ -3,7 +3,7 @@ import io from 'socket.io-client';
 import Login from './components/Login.js';
 import Chat from './components/Chat.js';
 
-const SOCKET_URL = 'http://localhost:5000';
+const SOCKET_URL = 'https://chatterly-6o6e.onrender.com';
 
 const App = () => {
   const [socket, setSocket] = useState(null);
