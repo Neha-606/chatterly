@@ -38,7 +38,7 @@ const MessageList = ({ messages, currentUser, typingUsers }) => {
             >
               <div className="message-header">
                 <span className="message-username">
-                  {isPrivate ? `📨 ${message.from || message.username}` : message.username}
+                  {isPrivate ? ` ${message.from || message.username}` : message.username}
                 </span>
                 <span className="message-time">{formatTime(message.timestamp)}</span>
               </div>

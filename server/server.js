@@ -101,7 +101,7 @@ io.on('connection', (socket) => {
         id: message._id,
         username: message.username,
         text: message.text,
-        timestamp: message.timestamp // This will be a proper Date object
+        timestamp: message.timestamp 
       });
     } catch (error) {
       console.error('Error saving message:', error);

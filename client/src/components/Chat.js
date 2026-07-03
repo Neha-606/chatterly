@@ -9,7 +9,7 @@ const Chat = ({ socket, username }) => {
   const [typingUsers, setTypingUsers] = useState({});
   const messagesEndRef = useRef(null);
 
-  // Only one room - 'general'
+  
   const currentRoom = 'general';
 
   useEffect(() => {

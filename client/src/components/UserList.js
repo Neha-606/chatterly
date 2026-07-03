@@ -28,7 +28,6 @@ const UserList = ({ users, onPrivateMessage }) => {
                 className="private-chat-btn"
                 onClick={() => setSelectedUser(user)}
               >
-                💬
               </button>
             </li>
           ))}
